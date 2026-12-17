@@ -1,0 +1,6 @@
+{
+  "name": "Série Diária de Vocabulário de um Orador",
+  "description": "Aprenda 10 palavras poderosas por dia para falar melhor, argumentar com clareza e convencer qualquer público.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

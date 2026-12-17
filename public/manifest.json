@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Série Diária de Vocabulário de um Orador",
+  "short_name": "Orador",
+  "description": "Aprenda palavras poderosas todos os dias para falar melhor, argumentar com clareza e convencer qualquer público.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "pt",
+  "theme_color": "#008055",
+  "background_color": "#EFEAE2",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
